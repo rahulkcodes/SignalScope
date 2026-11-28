@@ -37,8 +37,9 @@ carrier, and Android version.
 
 ## Google Play preparation
 
-Draft listing text, a privacy-policy HTML draft, a Data safety/App content
-worksheet, and a release checklist are in `play-release`. The privacy policy
-is not hosted yet; confirm the Play Console publisher identity and publish the
-policy at a public HTTPS URL before submission. No signing key or upload
+Draft listing text, a privacy-policy HTML page, a Data safety/App content
+worksheet, and a release checklist are in `play-release`. Confirm the Play
+Console publisher identity before submission. No signing key or upload
 artifact is included.
+
+Privacy policy: https://rahulkcodes.github.io/SignalScope/privacy-policy.html

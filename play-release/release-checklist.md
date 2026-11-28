@@ -3,8 +3,8 @@
 ## Before creating a release
 
 - [ ] Confirm the exact Play Console developer/publisher identity and account ownership. Do not infer a legal entity from the app name or support email.
-- [ ] Review the privacy-policy draft, replace its publisher placeholder, and publish it at a public HTTPS URL. Confirm the page is reachable without sign-in and not a ChartView AI policy page.
-- [ ] Add that live policy URL to Play Console and any in-app policy entry once the URL exists.
+- [x] Publish the privacy-policy page at `https://rahulkcodes.github.io/SignalScope/privacy-policy.html`. Confirm the exact publisher identity and replace the identity notice if needed before submission.
+- [ ] Add the live policy URL to Play Console and any in-app policy entry once the URL exists.
 - [ ] Finalize the store listing: app name, short/full description, support email, category, language, and worldwide country/region selection.
 - [ ] Complete Data safety using the current Console definitions, explicitly resolving the optional Cloudflare speed-test request/IP transfer.
 - [ ] Complete Target audience, Content rating, and App access declarations from the exact release build. State that there are no ads and no reviewer login.

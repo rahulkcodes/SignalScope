@@ -31,7 +31,7 @@ Signal-quality indexes are derived from available radio measurements. They are n
 ## Listing setup notes
 
 - **Support contact:** rahul.rahul.kumar704@gmail.com
-- **Privacy policy URL:** Not available yet. Host `privacy-policy.html` at a public HTTPS URL after confirming the publisher identity; do not enter a placeholder or reuse ChartView AI pages.
+- **Privacy policy URL:** `https://rahulkcodes.github.io/SignalScope/privacy-policy.html`
 - **Release regions:** Worldwide, subject to Play Console country/region availability and applicable requirements.
 - **Audience:** General audience; not specifically child-directed.
 - **Ads:** No ads in the current app.
