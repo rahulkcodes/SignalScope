@@ -1,0 +1,16 @@
+*.iml
+.idea/
+.gradle/
+.kotlin/
+build/
+**/build/
+app/debug/
+app/release/
+*.apk
+*.aab
+local.properties
+*.jks
+*.keystore
+key.properties
+google-services.json
+.DS_Store
